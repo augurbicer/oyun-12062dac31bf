@@ -2,15 +2,15 @@
 // Önbellek adı derleme dosyalarının adlarından oluşur. Player Settings'te
 // "Name Files As Hashes" açık olduğu için oyun değişince dosya adları, dolayısıyla
 // bu dosya da değişir: tarayıcı yeni çalışanı kurar, eski önbelleği siler.
-const cacheName = "elbise-" + "a0062abf9d55046fc4e3839a06894aca-942ee41948a509256dc39f2b7e2390fc-93f5d0f0f2fe1ca329f535de51228002";
+const cacheName = "elbise-" + "4da47c376ed96a96333f1dde872eb48a-f67fbed2ff1aa758f68029c7e39f33b0-e46d456ab3baa6d089e37af668d56a0b";
 const contentToCache = [
     "./",
     "index.html",
     "manifest.webmanifest",
-    "Build/55c718c5ecb741ffa20265fbde2d3c98.loader.js",
-    "Build/a0062abf9d55046fc4e3839a06894aca.framework.js.unityweb",
-    "Build/942ee41948a509256dc39f2b7e2390fc.data.unityweb",
-    "Build/93f5d0f0f2fe1ca329f535de51228002.wasm.unityweb",
+    "Build/772a50d4a7dee2ff163290d9cac2988b.loader.js",
+    "Build/4da47c376ed96a96333f1dde872eb48a.framework.js.unityweb",
+    "Build/f67fbed2ff1aa758f68029c7e39f33b0.data.unityweb",
+    "Build/e46d456ab3baa6d089e37af668d56a0b.wasm.unityweb",
     "TemplateData/style.css",
     "TemplateData/icons/ikon-192.png",
     "TemplateData/icons/ikon-512.png",
