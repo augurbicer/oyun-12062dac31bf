@@ -1462,7 +1462,7 @@ const fikirler=[
 ];
 let fikirSira=0,tebrik=0;
 function kontrol(){let yeni=0;for(const f of fikirler)if(!durum.yapilan.includes(f.id)&&f.tamam()){durum.yapilan.push(f.id);yeni++;if(f.id==='terlik')soyle('Terliklerini giydin, ayakkabılar kapıda!')}
- if(yeni){durum.yildiz=(durum.yildiz||0)+yeni;tebrik=Date.now();yildizGoster(true);konfeti()}kaydet()}
+ if(yeni){const once=durum.yildiz||0;durum.yildiz=once+yeni;tebrik=Date.now();yildizGoster(true);durum.toplam=(durum.toplam||once)+yeni;if(Math.floor(durum.toplam/10)>Math.floor((durum.toplam-yeni)/10)){konfeti(120);setTimeout(()=>soyle(`Tebrikler! ${Math.floor(durum.toplam/10)*10}. yıldızını kazandın!`),400)}}kaydet()}
 const buradakiler=()=>fikirler.filter(f=>(f.yer||'ev')===durum.yer&&!durum.yapilan.includes(f.id));
 function siradaki(){const k=buradakiler().filter(f=>!f.uygun||f.uygun());if(!k.length)return null;return k[fikirSira%k.length]}
 function fikirGoster(){
